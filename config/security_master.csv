@@ -1,0 +1,8 @@
+canonical_isin,ticker,sedol_alias,instrument_name,currency
+ISIN_SG1L01001701,D05,6175203,DBS Group Holdings (Sample),SGD
+ISIN_US0378331005,AAPL,2046251,Apple Inc (Sample),USD
+ISIN_CH0012032048,ROG,7110388,Roche Holding AG (Sample),CHF
+ISIN_US5949181045,MSFT,2588173,Microsoft Corp (Sample),USD
+ISIN_US02079K3059,GOOG,BYY88Y7,Alphabet Inc Class C (Sample),USD
+ISIN_GB0002374006,DGE,0237400,Diageo PLC (Sample),GBP
+ISIN_DE0007164600,SAP,4846288,SAP SE (Sample),EUR

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FlexQueryResponse queryName="DailyReconSample" type="AF">
+  <FlexStatements count="1">
+    <FlexStatement accountId="U00000000" fromDate="20261130" toDate="20261130">
+      <OpenPositions>
+        <OpenPosition isin="ISIN_SG1L01001701" symbol="D05" position="2000.00" markPrice="42.50" currency="SGD" fxRateToBase="0.7460" positionValue="63410.00" />
+        <OpenPosition isin="ISIN_CH0012032048" symbol="ROG" position="420.00" markPrice="250.00" currency="CHF" fxRateToBase="1.1280" positionValue="118440.00" />
+        <OpenPosition isin="ISIN_US5949181045" symbol="MSFT" position="4000.00" markPrice="422.50" currency="USD" fxRateToBase="1.0000" positionValue="1690000.00" />
+        <OpenPosition isin="ISIN_US02079K3059" symbol="GOOG" position="800.00" markPrice="175.00" currency="USD" fxRateToBase="1.0000" positionValue="140000.00" />
+      </OpenPositions>
+      <CashReport>
+        <CashReportCurrency currency="USD" endingCash="415000.00" fxRateToBase="1.0000" />
+      </CashReport>
+    </FlexStatement>
+  </FlexStatements>
+</FlexQueryResponse>

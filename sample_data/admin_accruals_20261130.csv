@@ -1,0 +1,3 @@
+cycle_date,accrual_id,category,amount_usd,note
+2026-11-30,FEE_ADMIN_NOV,ACCRUED_ADMIN_FEE,-12500.00,Monthly fund administration accrual per fee schedule
+2026-11-30,DIV_DGE_NOV,DIVIDEND_ACCRUAL,3502.43,Net of 15% WHT dividend receivable
