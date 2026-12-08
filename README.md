@@ -93,9 +93,11 @@ hillmere-recon-gate/
 python3 -m unittest discover -s tests -v
 ```
 
-## Commercial builds
+## Commercial builds & zero-egress Snowflake Native Apps
 
-Hillmere Private Limited builds custom fixed-scope deterministic reconciliation and filing extraction pipelines in 14 business days, handed over as an air-gapped container and full Git repository owned outright by the client.
+Hillmere Private Limited builds custom fixed-scope deterministic reconciliation and filing extraction pipelines handed over as an air-gapped container and full Git repository owned outright by the client, alongside zero-egress enterprise software running natively inside Snowflake:
 
-- Site & walkthroughs: https://hillmerehouse.com/demo/
-- Direct enquiry: wenjie@hillmerehouse.com
+- **Clearline for Snowflake (Deterministic Financial & FX Reconciliation Native App):** https://hillmerehouse.com/snowflake/clearline/
+- **OXAIDE_DATA (5-Source Singapore Corporate & KYB Dataset):** https://hillmerehouse.com/data/oxaide-sg-kyb/
+- **Site & walkthroughs:** https://hillmerehouse.com/demo/
+- **Direct enquiry:** enquiries@hillmerehouse.com

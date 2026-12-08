@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use or cite Hillmere Recon Gate in institutional engineering reviews or research, please cite it as below."
+type: software
+title: "Hillmere Recon Gate: Deterministic Multi-Custodian Position, Break & NAV Reconciliation Engine"
+version: 1.0.0
+date-released: 2026-12-08
+url: "https://hillmerehouse.com/snowflake/clearline/"
+repository-code: "https://github.com/leewenjie/hillmere-recon-gate"
+license: MIT
+authors:
+  - family-names: "Lee"
+    given-names: "Wen Jie"
+    affiliation: "Hillmere Private Limited (Singapore, UEN 201806463W)"
+keywords:
+  - financial-reconciliation
+  - custodian-reconciliation
+  - sox-404
+  - decimal-arithmetic
+  - nav-reconciliation
+  - snowflake
+  - fintech
